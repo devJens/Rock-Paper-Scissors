@@ -1,3 +1,5 @@
+//getting a random computer choice
+
 function getComputerChoice() {
     const choicesArr = ["Rock", "Paper", "Scissors"]
     const randomIndex = Math.floor( Math.random() * choicesArr.length )
@@ -5,6 +7,7 @@ function getComputerChoice() {
     return choicesArr[randomIndex]
 }
 
+//getting a human choice via window.prompt
 
 function getHumanChoice() {
     const humanChoice = window.prompt("Rock, Paper, Scissors – What's your choice?")
@@ -12,6 +15,7 @@ function getHumanChoice() {
     return humanChoice.toLowerCase()
 }
 
+// creating the round-mechanism, scoring-system and wrapping it all in a playGame-function. Finalizing the Game with a Five-Round-Loop-System
 
 function playGame() {
     let humanScore = 0
