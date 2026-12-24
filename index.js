@@ -80,8 +80,8 @@ function playGame() {
         }
     }
 
-    for(let i = 0; i < 6; i++) {
-        console.log(`Round ${i + 1}: ${playRound(getHumanChoice(), getComputerChoice())}`)
+    for(let i = 1; i < 6; i++) {
+        console.log(`Round ${i}: ${playRound(getHumanChoice(), getComputerChoice())}`)
         console.log(`Your Score: ${humanScore}`)
         console.log(`Computer Score: ${computerScore}`)
        
